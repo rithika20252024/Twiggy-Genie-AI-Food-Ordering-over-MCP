@@ -48,3 +48,6 @@ pnpm-debug.log*
 
 # Neon
 .neon/
+
+# Kiro internal spec tooling
+.kiro/
