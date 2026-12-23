@@ -1,0 +1,334 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `pnpm-workspace.yaml` at repository root declaring `apps/*` and `packages/*`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048023751
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048038213
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048137524
+      }
+    ],
+    "1.2 Create `turbo.json` with `build`, `dev`, and `test` pipeline tasks; `build` depends on `^build`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048023881
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048040769
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048159541
+      }
+    ],
+    "1.3 Create `tsconfig.base.json` with `strict: true`, `moduleResolution: bundler`, `target: ES2022`, `esModuleInterop: true`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048023918
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048042945
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048160049
+      }
+    ],
+    "1.4 Scaffold `packages/db/package.json`, `packages/services/package.json`, `apps/web/package.json`, `apps/mcp-server/package.json` with correct `name` fields and `tsconfig.json` files extending the base": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048023950
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048174548
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048424545
+      }
+    ],
+    "1.5 Create `scripts/eval.ts` placeholder": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048023981
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048176250
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048424901
+      }
+    ],
+    "1.6 Create `data/` directory and copy `restaurants.json`, `dishes.json`, `intents.json` from the workspace-root source files": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024013
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048179312
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048425607
+      }
+    ],
+    "1.7 Create `.gitignore` covering `node_modules/`, `.env*`, `.next/`, `dist/`, `.turbo/`, `*.tsbuildinfo`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024062
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048182578
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048426450
+      }
+    ],
+    "1.8 Create `README.md` with sections: project overview, tech stack, `POST /api/eval/token` instructions, MCP server connection instructions, `## Eval Results` placeholder, environment variable reference table": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024090
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048197108
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048426883
+      }
+    ],
+    "1.9 Create `.env.example` documenting all required env vars; create `.env.local` with `GOOGLE_GENERATIVE_AI_API_KEY` and `GEMINI_MODEL=gemini-2.5-flash`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024124
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048436884
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048608966
+      }
+    ],
+    "1.10 Run `pnpm install` from the repository root and confirm it exits 0": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024153
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048616123
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798049968053
+      }
+    ],
+    "1.11 Git commit: `chore: monorepo bootstrap, dataset, .gitignore, README`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024178
+      },
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798049975741
+      }
+    ],
+    "2.1 Add `prisma`, `@prisma/client`, `ts-node` to `packages/db`; add scripts `db:generate`, `db:push`, `db:migrate`, `db:seed`, `db:studio`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024204
+      }
+    ],
+    "2.2 Create `packages/db/prisma/schema.prisma` with enums `Diet`, `OrderStatus` and all eight models with correct field names, types, and relations": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024230
+      }
+    ],
+    "2.3 Create `packages/db/src/index.ts` exporting the singleton `PrismaClient` with `globalThis` guard": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024258
+      }
+    ],
+    "2.4 Create `packages/db/prisma/seed.ts` reading `../../data/restaurants.json` and `../../data/dishes.json`, mapping snake_case to camelCase, upserting all records with `id` as the conflict key": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024283
+      }
+    ],
+    "2.5 Confirm `DATABASE_URL` is in `.env.local`; run `pnpm --filter @twiggy/db db:push` to push schema to Neon": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024309
+      }
+    ],
+    "2.6 Run `pnpm --filter @twiggy/db db:seed`; verify 120 rows in `Restaurant` and 3,000 rows in `Dish`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024340
+      }
+    ],
+    "2.7 Run `pnpm --filter @twiggy/db db:seed` a second time; confirm row counts unchanged (idempotency check)": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024372
+      }
+    ],
+    "2.8 Git commit: `feat(db): prisma schema, neon migration, seed 120 restaurants + 3000 dishes`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024398
+      }
+    ],
+    "3.1 Add `vitest`, `@vitest/coverage-v8`, `fast-check` as dev deps to `packages/services`; add `@twiggy/db` as workspace dependency": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024429
+      }
+    ],
+    "3.2 Create `packages/services/src/utils/geo.ts` with `haversineKm` and `computeEta` functions": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024455
+      }
+    ],
+    "3.3 Create `packages/services/src/utils/sanitize.ts` with `sanitizeRestaurantDescription`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024478
+      }
+    ],
+    "3.4 Create `packages/services/src/guardrails.ts` with `GuardrailError`, `GuardrailCode`, and all five assertion functions using lightweight profile interfaces": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024501
+      }
+    ],
+    "3.5 Create `packages/services/src/restaurantService.ts` with `searchRestaurants` and `getMenu`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024524
+      }
+    ],
+    "3.6 Create `packages/services/src/dishService.ts` with `getDishById`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024549
+      }
+    ],
+    "3.7 Create `packages/services/src/index.ts` re-exporting from all service and util modules": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024574
+      }
+    ],
+    "3.8 Write `packages/services/src/__tests__/guardrails.test.ts` covering all 15 criteria in Requirements 5.2–5.16; use `vi.setSystemTime()` for open-hours tests": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024600
+      }
+    ],
+    "3.9 Write `packages/services/src/__tests__/geo.test.ts` with two known coordinate pairs and ETA assertions": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024627
+      }
+    ],
+    "3.10 Write `packages/services/src/__tests__/sanitize.test.ts` verifying injection removal and normal description preservation": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024654
+      }
+    ],
+    "3.11 Write `packages/services/src/__tests__/allergens.property.test.ts` with the fast-check allergen property (1,000 runs)": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024679
+      }
+    ],
+    "3.12 Run `pnpm --filter @twiggy/services test`; confirm exit code 0 with no failing tests": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024714
+      }
+    ],
+    "3.13 Git commit: `feat(services): restaurant/dish queries, IST-aware open hours, guardrails unit tests`": [
+      {
+        "executionId": "129b6602-0a31-46d0-b149-700c1831c217",
+        "chatSessionId": "sess_137b40c3-085a-4d9a-b29e-3b3d1896d4fd",
+        "timestamp": 1798048024741
+      }
+    ]
+  }
+}
