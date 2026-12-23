@@ -4,6 +4,7 @@ import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/
 import { validateToken } from "@twiggy/services";
 import { prisma } from "@twiggy/db";
 import { buildMcpServer } from "./server";
+import { startSimulator } from "./simulator";
 import type { McpUser } from "./tools/types";
 
 const PORT = Number(process.env.MCP_PORT ?? 3001);
@@ -99,6 +100,7 @@ app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
 // ---------------------------------------------------------------------------
 const httpServer = app.listen(PORT, () => {
   console.log(`Twiggy MCP server listening on http://localhost:${PORT}/mcp`);
+  startSimulator();
 });
 
 async function shutdown() {
