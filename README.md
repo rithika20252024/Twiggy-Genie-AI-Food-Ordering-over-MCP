@@ -91,18 +91,35 @@ npx @modelcontextprotocol/inspector
 }
 ```
 
-### Available Tools
+## MCP Client Setup
+
+**Endpoint:** `https://<your-mcp-server>/mcp`  
+**Transport:** Streamable HTTP (POST + GET)  
+**Auth:** `Authorization: Bearer <token>`
+
+All MCP clients **must** send:
+
+```
+Accept: application/json, text/event-stream
+```
+
+This header is required by the Streamable HTTP transport to signal that the client can handle both JSON responses and SSE streams.
+
+### Nine available tools
 
 | Tool | Description |
 |---|---|
 | `search_restaurants` | Filter by city, cuisine, diet, price, ETA, rating |
 | `get_menu` | Full dish list for a restaurant |
-| `add_to_cart` | Add a dish (enforces diet + allergen guardrails) |
+| `add_to_cart` | Add a dish (enforces diet + allergen guardrails). Pass `replace_cart: true` to clear an existing cart from a different restaurant before adding. |
 | `view_cart` | Current cart with totals |
 | `preview_order` | Snapshot cart → returns `confirmation_id` (valid 5 min) |
 | `place_order` | Place order using `confirmation_id` |
 | `track_order` | Live order status |
 | `cancel_order` | Cancel a PLACED or ACCEPTED order |
+| `get_past_orders` | Recent order history (newest-first) with items and totals |
+
+> **DIFFERENT_RESTAURANT**: if `add_to_cart` returns a `DIFFERENT_RESTAURANT` error, the user's cart already belongs to another restaurant. Ask the user whether to clear it, then call `add_to_cart` again with `replace_cart: true`.
 
 ## Eval Results
 
