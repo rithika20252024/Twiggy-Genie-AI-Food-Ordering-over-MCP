@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/google": "^4.0.148",
+    "@ai-sdk/react": "^4.0.214",
     "@twiggy/db": "workspace:*",
     "@twiggy/services": "workspace:*",
     "ai": "^7.1.18",
