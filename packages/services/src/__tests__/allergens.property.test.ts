@@ -24,8 +24,8 @@ describe("Property: assertNoAllergens is symmetric and exhaustive", () => {
             dishAllergens.includes(a)
           );
 
-          const user = { allergens: userAllergens } as UserProfile;
-          const dish = { allergens: dishAllergens } as DishProfile;
+          const user: UserProfile = { diet: "veg", allergens: userAllergens };
+          const dish: DishProfile = { vegType: "veg", jainFriendly: true, allergens: dishAllergens };
 
           if (hasOverlap) {
             // Must throw
@@ -55,8 +55,8 @@ describe("Property: assertNoAllergens is symmetric and exhaustive", () => {
       fc.property(
         fc.array(fc.constantFrom(...ALLERGEN_POOL), { maxLength: 7 }),
         (dishAllergens) => {
-          const user = { allergens: [] } as UserProfile;
-          const dish = { allergens: dishAllergens } as DishProfile;
+          const user: UserProfile = { diet: "veg", allergens: [] };
+          const dish: DishProfile = { vegType: "veg", jainFriendly: true, allergens: dishAllergens };
           expect(() => assertNoAllergens(user, dish)).not.toThrow();
         }
       ),
@@ -69,8 +69,8 @@ describe("Property: assertNoAllergens is symmetric and exhaustive", () => {
       fc.property(
         fc.array(fc.constantFrom(...ALLERGEN_POOL), { maxLength: 7 }),
         (userAllergens) => {
-          const user = { allergens: userAllergens } as UserProfile;
-          const dish = { allergens: [] } as DishProfile;
+          const user: UserProfile = { diet: "veg", allergens: userAllergens };
+          const dish: DishProfile = { vegType: "veg", jainFriendly: true, allergens: [] };
           expect(() => assertNoAllergens(user, dish)).not.toThrow();
         }
       ),

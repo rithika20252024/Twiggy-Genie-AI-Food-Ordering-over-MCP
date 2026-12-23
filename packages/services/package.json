@@ -8,12 +8,16 @@
     "build": "tsc",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "test:integration": "dotenv -e ../../.env.local -- sh -c 'DATABASE_URL=\"$DATABASE_URL_UNPOOLED\" vitest run --config vitest.integration.config.ts'"
   },
   "dependencies": {
-    "@twiggy/db": "workspace:*"
+    "@twiggy/db": "workspace:*",
+    "bcryptjs": "^3.0.3"
   },
   "devDependencies": {
+    "@types/bcryptjs": "^3.0.0",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^2.1.4",
     "fast-check": "^3.22.0",
     "typescript": "^5.6.3",

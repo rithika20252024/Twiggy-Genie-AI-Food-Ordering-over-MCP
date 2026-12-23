@@ -236,3 +236,52 @@ export function assertConfirmationValid(
 export function assertBudgetLimit(newTotal: number): "OK" | "NEEDS_RECONFIRMATION" {
   return newTotal > 2000 ? "NEEDS_RECONFIRMATION" : "OK";
 }
+
+// ---------------------------------------------------------------------------
+// assertCartMatchesSnapshot
+// ---------------------------------------------------------------------------
+
+export interface CartSnapshotItem {
+  dishId: string;
+  name: string;
+  qty: number;
+  price: number;
+}
+
+/**
+ * Verifies that the live cart items exactly match the snapshot taken at preview time.
+ * Called inside the placeOrder Prisma transaction before writing the Order row.
+ *
+ * Both sides are sorted by dishId before comparison so order doesn't matter.
+ * Throws CART_MODIFIED_AFTER_PREVIEW on any mismatch (addition, removal, quantity change, price change).
+ */
+export function assertCartMatchesSnapshot(
+  liveItems: Array<{ dishId: string; dish: { name: string; price: number }; quantity: number }>,
+  snapshot: CartSnapshotItem[]
+): void {
+  const sortedLive = [...liveItems].sort((a, b) => a.dishId.localeCompare(b.dishId));
+  const sortedSnap = [...snapshot].sort((a, b) => a.dishId.localeCompare(b.dishId));
+
+  if (sortedLive.length !== sortedSnap.length) {
+    throw new GuardrailError("CART_MODIFIED_AFTER_PREVIEW", {
+      reason: `Cart has ${sortedLive.length} items but snapshot has ${sortedSnap.length}`,
+    });
+  }
+
+  for (let i = 0; i < sortedLive.length; i++) {
+    const live = sortedLive[i];
+    const snap = sortedSnap[i];
+
+    if (
+      live.dishId !== snap.dishId ||
+      live.quantity !== snap.qty ||
+      live.dish.price !== snap.price
+    ) {
+      throw new GuardrailError("CART_MODIFIED_AFTER_PREVIEW", {
+        reason: "Cart item does not match preview snapshot",
+        liveItem: { dishId: live.dishId, qty: live.quantity, price: live.dish.price },
+        snapItem: { dishId: snap.dishId, qty: snap.qty, price: snap.price },
+      });
+    }
+  }
+}

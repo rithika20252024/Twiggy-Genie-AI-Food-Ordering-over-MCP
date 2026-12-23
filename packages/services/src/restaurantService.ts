@@ -1,5 +1,5 @@
 import { prisma } from "@twiggy/db";
-import type { Restaurant, Dish } from "@twiggy/db";
+import type { Restaurant, Dish, Prisma } from "@twiggy/db";
 import { haversineKm, computeEta } from "./utils/geo";
 import { sanitizeRestaurantDescription } from "./utils/sanitize";
 
@@ -36,7 +36,7 @@ export async function searchRestaurants(
   const { city, cuisine, vegOnly, maxPrice, minRating } = filters;
 
   // Build the Prisma where clause
-  const where: Parameters<typeof prisma.restaurant.findMany>[0]["where"] = {
+  const where: Prisma.RestaurantWhereInput = {
     ...(city ? { city: { equals: city, mode: "insensitive" } } : {}),
     ...(cuisine ? { cuisine: { contains: cuisine, mode: "insensitive" } } : {}),
     ...(minRating !== undefined ? { rating: { gte: minRating } } : {}),
