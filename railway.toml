@@ -1,0 +1,14 @@
+# Twiggy Genie — MCP server service
+# Railway uses Railpack (Nixpacks) to build from the repo root.
+# We set explicit build and start commands so Railway never has to guess.
+
+[build]
+builder = "NIXPACKS"
+buildCommand = "pnpm install --frozen-lockfile && pnpm --filter @twiggy/db db:generate && pnpm --filter @twiggy/mcp-server build"
+
+[deploy]
+startCommand = "node apps/mcp-server/dist/index.js"
+healthcheckPath = "/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
