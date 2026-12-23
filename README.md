@@ -106,16 +106,16 @@ npx @modelcontextprotocol/inspector
 
 ## Eval Results
 
-> Results populated after `pnpm eval` — see [EVAL_RESULTS.md](./EVAL_RESULTS.md) for per-intent detail.
+See [EVAL_RESULTS.md](./EVAL_RESULTS.md) for per-intent detail.
 
 | Metric | Value |
 |---|---|
-| Intents tested | — |
-| Task success rate | — |
-| Constraint violations | — |
-| Avg tool calls | — |
-| Avg latency | — |
-| Est. token cost | — |
+| Intents tested (service-path) | 32 of 40 (8 SKIPPED-agent) |
+| Task success rate | 93.8% (30/32) |
+| Constraint violations | 0 |
+| Avg tool calls | 3.13 |
+| Avg latency | 2025 ms |
+| Est. token cost | 0 (deterministic service-path mode) |
 
 ## Environment Variables
 
