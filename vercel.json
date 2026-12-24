@@ -1,0 +1,15 @@
+{
+  "buildCommand": "pnpm --filter @twiggy/db db:generate && pnpm --filter @twiggy/web build",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "outputDirectory": "apps/web/.next",
+  "framework": "nextjs",
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" }
+  ],
+  "crons": [
+    {
+      "path": "/api/simulator",
+      "schedule": "* * * * *"
+    }
+  ]
+}
