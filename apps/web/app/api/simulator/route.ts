@@ -1,8 +1,10 @@
 /**
  * GET /api/simulator — Order lifecycle simulator
  *
- * Called by a Vercel cron job every minute (see vercel.json).
- * Advances non-terminal orders through the lifecycle.
+ * Called by an external scheduler or manually during evaluation.
+ * Advances non-terminal orders through the lifecycle. The Hobby deployment
+ * intentionally does not declare a sub-daily Vercel cron because that requires
+ * a paid plan.
  * Protected by a shared secret so only Vercel can call it.
  */
 import { NextResponse } from "next/server";
