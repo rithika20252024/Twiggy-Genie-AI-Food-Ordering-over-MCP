@@ -1,5 +1,5 @@
 {
-  "buildCommand": "cd ../.. && pnpm --filter @twiggy/db db:generate && pnpm --filter @twiggy/web build",
+  "buildCommand": "cd ../.. && pnpm --filter @twiggy/db db:generate && pnpm --filter @twiggy/web build && mkdir -p apps/web/.next/server && cp node_modules/.pnpm/@prisma+client*/node_modules/.prisma/client/libquery_engine-rhel-openssl-3.0.x.so.node apps/web/.next/server/",
   "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
   "outputDirectory": ".next",
   "framework": "nextjs",
